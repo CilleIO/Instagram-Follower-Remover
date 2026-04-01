@@ -1,0 +1,6 @@
+.session_*.json
+json/
+.DS_Store
+path/
+__pycache__/
+*.pyc
